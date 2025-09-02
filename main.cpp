@@ -8,5 +8,7 @@ int main(){
     int x = 20;
     int sum = x+y;
     cout<<sum<<endl;
+    int sub = x - y;
+    cout<< sub<<endl;
     return 0;
 }
